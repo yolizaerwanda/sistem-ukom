@@ -1,0 +1,19 @@
+
+# Python virtual environment
+.venv/
+
+# MkDocs generated website
+site/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Sensitive configuration files
+.env
+.env.*
+!.env.example
+credentials.json
+
+# Editor files
+.vscode/
